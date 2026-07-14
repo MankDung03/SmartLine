@@ -1,0 +1,74 @@
+.custom-calendal-show-btn .react-datetime-picker__calendar-button {
+    position: absolute;
+    right: -3.5rem;
+    top: 0;
+    bottom: 0;
+    transition: all 0.3s;
+}
+.custom-calendal-show-btn .react-datetime-picker__calendar-button:hover {
+    opacity: 0.6;
+}
+
+.react-calendar__navigation__prev2-button,
+.react-calendar__navigation__next2-button {
+    display: none;
+}
+
+.react-calendar__month-view {
+    padding: 1.2rem;
+}
+
+.react-calendar__month-view__days {
+    border: 0.1rem solid #E5E7EB;
+    border-radius: 0.6rem;
+    overflow: hidden;
+}
+.react-calendar__month-view__days .react-calendar__month-view__days__day{
+    border-top: 0.1rem solid #E5E7EB;
+    border-right: 0.1rem solid #E5E7EB;
+    font-size: 1.4rem !important;
+}
+.react-calendar__month-view__days .react-calendar__month-view__days__day:nth-child(7n){
+    border-right: none;
+}
+.react-calendar__month-view__days .react-calendar__month-view__days__day:nth-child(-n+7){
+    border-top: none;
+}
+
+.react-calendar__month-view__days__day--weekend {
+    color: #111827 !important;
+}
+.react-calendar__month-view__days__day--neighboringMonth {
+    color: #9CA3AF !important;
+    background-color: #F9FAFB !important;
+}
+
+.react-calendar__tile--active {
+    background: #20b65c !important;
+    color: white !important;
+}
+
+.react-datetime-picker__inputGroup {
+    flex-grow: unset !important;
+    padding: 0 1.2rem !important;
+}
+
+.custom-style-date-ranger-picker .react-datetimerange-picker__wrapper {
+    border: 0.1rem solid #D1D5DB;
+    border-radius: 0.6rem;
+    height: 3.6rem;
+    padding: 0 1.2rem;
+}
+
+.custom-style-date-ranger-picker .react-datetimerange-picker__clear-button {
+    display: none;
+}
+
+.custom-calendal-position .react-datetimerange-picker__calendar {
+    left: unset !important;
+    right: 0 !important;
+}
+
+.react-datetime-picker__calendar {
+    margin-top: '.5rem';
+}

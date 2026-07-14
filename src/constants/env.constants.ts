@@ -1,0 +1,17 @@
+import { parseString } from "@/misc/type-guard.misc";
+
+export const {
+  NEXT_PUBLIC_PREFIX_URL,
+  NEXT_PUBLIC_PUSHER_APP_KEY,
+  NEXT_PUBLIC_PUSHER_APP_CLUSTER,
+} = {
+  NEXT_PUBLIC_PREFIX_URL: parseString(
+    process.env.NEXT_PUBLIC_PREFIX_URL,
+    "NEXT_PUBLIC_PREFIX_URL",
+  ),
+  NEXT_PUBLIC_PUSHER_APP_KEY: parseString(process.env.NEXT_PUBLIC_PUSHER_APP_KEY, "NEXT_PUBLIC_PUSHER_APP_KEY"),
+  NEXT_PUBLIC_PUSHER_APP_CLUSTER: parseString(
+    process.env.NEXT_PUBLIC_PUSHER_APP_CLUSTER,
+    "NEXT_PUBLIC_PUSHER_APP_CLUSTER"
+  ),
+};

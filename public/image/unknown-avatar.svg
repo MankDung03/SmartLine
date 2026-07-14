@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="140.445" height="128" viewBox="0 0 140.445 128">
+  <defs>
+    <clipPath id="clip-path">
+      <path id="person" d="M140.445,103.972V122.58H0V104.04C16.563,80.633,42.6,66.862,70.246,66.887,98.943,66.887,124.434,81.454,140.445,103.972Zm-46.8-74.221c0,13.67-10.48,24.753-23.407,24.753S46.827,43.422,46.827,29.752,57.306,5,70.234,5,93.641,16.081,93.641,29.752Z" transform="translate(0 -4.999)" fill="#d1d5db"/>
+    </clipPath>
+  </defs>
+  <g id="Group_6269" data-name="Group 6269" transform="translate(-287.467 -579)">
+    <circle id="Ellipse_50" data-name="Ellipse 50" cx="64" cy="64" r="64" transform="translate(293.689 579)" fill="#f3f4f6"/>
+    <g id="Mask_Group_1" data-name="Mask Group 1" transform="translate(287.467 589.419)" clip-path="url(#clip-path)">
+      <circle id="Ellipse_55" data-name="Ellipse 55" cx="64" cy="64" r="64" transform="translate(6.222 -10.419)" fill="#d1d5db"/>
+    </g>
+  </g>
+</svg>

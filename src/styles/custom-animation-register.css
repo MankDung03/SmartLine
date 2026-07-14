@@ -1,0 +1,52 @@
+
+
+.box-wraper {
+    display: flex;
+}
+
+.box-wraper .box-wraper__item {
+    position: relative;
+    width: 100%;
+    height: fit-content;
+    transform-style: preserve-3d;
+    perspective: 1000rem;
+}
+
+.box-wraper .box-wraper__item .text-wrap {
+    perspective: inherit;
+    backface-visibility: hidden;
+    transform: translateY(0) translateZ(0);
+    z-index: 2;
+    position: relative;
+}
+
+.box-wraper .box-wraper__item .content-box__front {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    transform-style: preserve-3d;
+    transition: transform 0.6s ease;
+    backface-visibility: hidden;
+    transform: rotateY(0deg);
+}
+
+.box-wraper .box-wraper__item .content-box__back {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    transition: transform 0.6s ease;
+    backface-visibility: hidden;
+    transform: rotateY(180deg);
+}
+
+.box-wraper .box-wraper__item.step-2 .content-box__front {
+    transform: rotateY(-180deg);
+    transform-style: preserve-3d;
+}
+
+.box-wraper .box-wraper__item.step-2 .content-box__back {
+    transform: rotateY(0deg);
+    transform-style: preserve-3d;
+}
